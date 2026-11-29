@@ -4,6 +4,26 @@
       "activo": true,
       "servidor_1": "",
       "servidor_2": "",
+      "servidores": [
+        {
+          "id": "srv_1",
+          "nombre": "Servidor 1",
+          "url": "",
+          "habilitado": true
+        },
+        {
+          "id": "srv_2",
+          "nombre": "Servidor 2",
+          "url": "",
+          "habilitado": true
+        },
+        {
+          "id": "srv_1795940228805",
+          "nombre": "Canales prueba",
+          "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+          "habilitado": true
+        }
+      ],
       "canales_extra": [
         {
           "nombre": "Canal Web Prueba",
