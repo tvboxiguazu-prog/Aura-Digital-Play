@@ -1,0 +1,17 @@
+{
+  "dispositivos": {
+    "prueba": {
+      "activo": true,
+      "servidor_1": "",
+      "servidor_2": "",
+      "canales_extra": [
+        {
+          "nombre": "Canal Web Prueba",
+          "programa": "Señal en Vivo",
+          "categoria": "Argentina",
+          "url": "https://srv1.ejemplo.com/prueba.m3u8"
+        }
+      ]
+    }
+  }
+}
