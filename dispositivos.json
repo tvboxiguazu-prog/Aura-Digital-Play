@@ -2,21 +2,9 @@
   "dispositivos": {
     "prueba": {
       "activo": true,
-      "servidor_1": "",
+      "servidor_1": "https://iptv-org.github.io/iptv/languages/spa.m3u",
       "servidor_2": "",
       "servidores": [
-        {
-          "id": "srv_1",
-          "nombre": "Servidor 1",
-          "url": "",
-          "habilitado": true
-        },
-        {
-          "id": "srv_2",
-          "nombre": "Servidor 2",
-          "url": "",
-          "habilitado": true
-        },
         {
           "id": "srv_1795940228805",
           "nombre": "Canales prueba",
