@@ -6,20 +6,13 @@
       "servidor_2": "",
       "servidores": [
         {
-          "id": "srv_1795940228805",
-          "nombre": "Canales prueba",
+          "id": "srv_1795942452490",
+          "nombre": "Servidor 1",
           "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
           "habilitado": true
         }
       ],
-      "canales_extra": [
-        {
-          "nombre": "Canal Web Prueba",
-          "programa": "Señal en Vivo",
-          "categoria": "Argentina",
-          "url": "https://srv1.ejemplo.com/prueba.m3u8"
-        }
-      ]
+      "canales_extra": []
     }
   }
 }
