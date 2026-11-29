@@ -13,6 +13,27 @@
         }
       ],
       "canales_extra": []
+    },
+    "living": {
+      "activo": true,
+      "servidor_1": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+      "servidor_2": "",
+      "servidores": [
+        {
+          "id": "srv_1795946526656",
+          "nombre": "Servidor 1",
+          "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+          "habilitado": true
+        }
+      ],
+      "canales_extra": [
+        {
+          "nombre": "AR",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://iptv-org.github.io/iptv/languages/spa.m3u"
+        }
+      ]
     }
   }
 }
