@@ -25,6 +25,90 @@
           "programa": "Señal en Vivo",
           "categoria": "AR",
           "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8"
+        },
+        {
+          "nombre": "America",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8"
+        },
+        {
+          "nombre": "Telefe",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8"
+        },
+        {
+          "nombre": "Telemax",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8"
+        },
+        {
+          "nombre": "Perfiltv",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8"
+        },
+        {
+          "nombre": "Net tv",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
+        },
+        {
+          "nombre": "Canal 26",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+        },
+        {
+          "nombre": "Cartoonnetwork",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
+        },
+        {
+          "nombre": "Discovery Channel",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8"
+        },
+        {
+          "nombre": "E40",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion"
+        },
+        {
+          "nombre": "Disney Channel",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+        },
+        {
+          "nombre": "Cine Canal",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8"
+        },
+        {
+          "nombre": "E!",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8"
+        },
+        {
+          "nombre": "Universial st",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8"
+        },
+        {
+          "nombre": "TNT Sport",
+          "programa": "Señal en Vivo",
+          "categoria": "AR",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
         }
       ]
     }
