@@ -16,15 +16,22 @@
     },
     "living": {
       "activo": true,
-      "servidor_1": "",
+      "servidor_1": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
       "servidor_2": "",
-      "servidores": [],
+      "servidores": [
+        {
+          "id": "srv_1795948336482",
+          "nombre": "Telefe",
+          "url": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
+          "habilitado": true
+        }
+      ],
       "canales_extra": [
         {
-          "nombre": "TV",
+          "nombre": "El Trecetv",
           "programa": "Señal en Vivo",
           "categoria": "AR",
-          "url": "https://iptv-org.github.io/iptv/languages/spa.m3u"
+          "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8"
         }
       ]
     }
