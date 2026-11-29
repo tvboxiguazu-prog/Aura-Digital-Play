@@ -16,16 +16,9 @@
     },
     "living": {
       "activo": true,
-      "servidor_1": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
+      "servidor_1": "",
       "servidor_2": "",
-      "servidores": [
-        {
-          "id": "srv_1795948336482",
-          "nombre": "Telefe",
-          "url": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
-          "habilitado": true
-        }
-      ],
+      "servidores": [],
       "canales_extra": [
         {
           "nombre": "El Trecetv",
